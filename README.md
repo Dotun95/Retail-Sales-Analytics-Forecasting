@@ -66,6 +66,7 @@ One-sample t-tests were conducted at a 5% significance level to compare sample r
 | P-value | - | 0.9989 | 0.6063 |
 
 Simple random sampling produced a mean closer to the population mean, while stratified sampling better preserved regional representation.
+![Sampling Comparison](figures/regional_sampling_comparison.png)
 
 ### 3. Exploratory Data Analysis
 
@@ -85,6 +86,10 @@ The exploratory data analysis investigated:
 - Electronics was the highest-performing product category by revenue, generating €1.35 million.
 - Grocery recorded the highest number of units sold.
 - In-store transactions accounted for approximately 70.5% of total revenue.
+
+ ![Sales by Category](figures/sales_by_category.png)
+
+![Sales by Channel](figures/sales_by_channel.png)
 
 ### 4. Regression Modelling
 
@@ -119,6 +124,9 @@ The final regression model was evaluated using:
 - Durbin-Watson test
 
 The diagnostic analysis identified evidence of heteroscedasticity and non-normal residuals, highlighting opportunities for further model improvement.
+![Correlation Heatmap](figures/correlation_regression_3.png)
+
+![Regression Comparison](figures/regression_model_comparison.png)
 
 ### 5. Time Series Analysis and Forecasting
 
@@ -145,6 +153,9 @@ A chronological 80:20 train-test split was used to preserve the temporal orderin
 | SARIMA(0,0,0)(1,0,0,7) | 2,564.50 | 9,883,598.96 | 20.8% |
 
 The SARIMA model achieved the lowest forecasting error across the three evaluation metrics, although residual autocorrelation indicated that further model refinement was necessary.
+![Seasonal Decomposition](figures/seasonal_decomposition.png)
+
+![Forecasting Model Comparison](figures/forecast_model_comparison.png)
 
 ## Key Findings
 
