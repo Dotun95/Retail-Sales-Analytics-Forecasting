@@ -124,6 +124,7 @@ The final regression model was evaluated using:
 - Durbin-Watson test
 
 The diagnostic analysis identified evidence of heteroscedasticity and non-normal residuals, highlighting opportunities for further model improvement.
+
 ![Correlation Heatmap](figures/correlation_regression_3.png)
 
 ![Regression Comparison](figures/regression_model_comparison.png)
