@@ -66,6 +66,7 @@ One-sample t-tests were conducted at a 5% significance level to compare sample r
 | P-value | - | 0.9989 | 0.6063 |
 
 Simple random sampling produced a mean closer to the population mean, while stratified sampling better preserved regional representation.
+
 ![Sampling Comparison](figures/regional_sampling_comparison.png)
 
 ### 3. Exploratory Data Analysis
@@ -154,6 +155,7 @@ A chronological 80:20 train-test split was used to preserve the temporal orderin
 | SARIMA(0,0,0)(1,0,0,7) | 2,564.50 | 9,883,598.96 | 20.8% |
 
 The SARIMA model achieved the lowest forecasting error across the three evaluation metrics, although residual autocorrelation indicated that further model refinement was necessary.
+
 ![Seasonal Decomposition](figures/seasonal_decomposition.png)
 
 ![Forecasting Model Comparison](figures/forecast_model_comparison.png)
