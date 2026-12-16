@@ -9,8 +9,6 @@ This project presents an end-to-end statistical analysis of retail sales data to
 
 The analysis was conducted using 20,000 retail transactions and 365 daily sales observations across five regions in Ireland: Dublin, Cork, Galway, Limerick and Waterford.
 
-This project was completed as part of my MSc in Data Analytics at the National College of Ireland.
-
 ## Project Objectives
 
 - Compare simple random sampling and stratified random sampling techniques.
